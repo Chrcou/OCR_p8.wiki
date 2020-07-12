@@ -551,18 +551,18 @@ Once the todo is edited, restores the standard display
 <a name="View+render"></a>
 
 ### view.render(viewCmd, parameter)
-Based on the viewCmd argument, will launch one of the following functions
-showEntries : shows the todos
-removeItem : removes a todo (in the DOM)
-updateElementCount : updates the number of completed todos
-clearCompletedButton : hides or shows the clearCompletedButton
-contentBlockVisibility : hides or shows the footer of the page
-toggleAll : check or uncheck all the todos
-setFilter : will put a button on the selected or unselected state
-clearNewTodo : will clear the new todo input field
-elementComplete : shows an element as completed
-editItem : puts the display in editing mode
-editItemDone : exits the editing mode and update the title of the todo
+Based on the viewCmd argument, will launch one of the following functions. 
+showEntries : shows the todos. 
+removeItem : removes a todo (in the DOM). 
+updateElementCount : updates the number of completed todos. 
+clearCompletedButton : hides or shows the clearCompletedButton. 
+contentBlockVisibility : hides or shows the footer of the page. 
+toggleAll : check or uncheck all the todos. 
+setFilter : will put a button on the selected or unselected state. 
+clearNewTodo : will clear the new todo input field. 
+elementComplete : shows an element as completed. 
+editItem : puts the display in editing mode. 
+editItemDone : exits the editing mode and update the title of the todo. 
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
