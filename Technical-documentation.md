@@ -551,7 +551,7 @@ Once the todo is edited, restores the standard display
 <a name="View+render"></a>
 
 ### view.render(viewCmd, parameter)
-Based on the viewCmd argument, will launch one of the following functions
+Based on the viewCmd argument, will launch one of the following functions<br>
 showEntries : shows the todos<br>
 removeItem : removes a todo (in the DOM)<br>
 updateElementCount : updates the number of completed todos<br>
