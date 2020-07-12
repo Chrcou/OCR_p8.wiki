@@ -545,8 +545,8 @@ Once the todo is edited, restores the standard display
 
 | Param | Type |
 | --- | --- |
-| id | <code>\*</code> | 
-| title | <code>\*</code> | 
+| id | <code>Number</code> | 
+| title | <code>String</code> | 
 
 <a name="View+render"></a>
 
@@ -568,7 +568,7 @@ editItemDone : exits the editing mode and update the title of the todo
 
 | Param | Type | Description |
 | --- | --- | --- |
-| viewCmd | <code>\*</code> | the key of the function to launch in the viewCommands object. |
+| viewCmd | <code>String</code> | the key of the function to launch in the viewCommands object. |
 | parameter | <code>\*</code> |  |
 
 <a name="View+_itemId"></a>
