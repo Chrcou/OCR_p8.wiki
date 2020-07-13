@@ -1,18 +1,16 @@
-[![](http://testp8.chrcou.fr/GitHubImages/videoImg.png)](http://www.youtube.com/watch?v=w_iVh1GaxZg "Dareboost : todolistme.net vs OCR Project 8 (DA front end)")
-
 # Performance audit
 
  
 
  This audit will analyse the performance of the website http://todolistme.net/ and compare them to the performance of our projet.
 
-![img](https://translate.googleusercontent.com/image_0.png)
+![img](http://testp8.chrcou.fr/GitHubImages/scoreCard.png)
 
 If, in use, the competing site does not suffer from a particular lack of performance (creating a task takes 40 ms, finishing one 21 and deleting one 16), the load is touchier (like shown in the LightHouse audit capture above).
 
  
 
-![img](https://translate.googleusercontent.com/image_1.png)
+![img](http://testp8.chrcou.fr/GitHubImages/domload.png)
 
 On the graph above, we notice that the DOM takes 5S to load completely and that the window.onload call is available after 8s. 
 
@@ -24,7 +22,7 @@ Admittedly, the competing site offers more functions ( planning, multiple lists,
 
 → Not every library are loaded in a “ minified ” version (example : jQuery-UI). This appears clearly in the size of the scripts  : 800ko (while the sum of the pictures' sizes gives 300ko).  
 
-![img](https://translate.googleusercontent.com/image_2.png)
+![img](http://testp8.chrcou.fr/GitHubImages/vs.png)
 
 Moreover,  compared to a site in " vanilla JS ", jQuery tends to slow down pages.
 
@@ -34,9 +32,7 @@ Moreover,  compared to a site in " vanilla JS ", jQuery tends to slow down pages
 
 → The competing website isn't responsive.
 
- 
-
-=> integrate video
+[![](http://testp8.chrcou.fr/GitHubImages/videoImg.png)](http://www.youtube.com/watch?v=w_iVh1GaxZg "Dareboost : todolistme.net vs OCR Project 8 (DA front end)")
 
  
 
