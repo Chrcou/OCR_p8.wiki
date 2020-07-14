@@ -555,7 +555,7 @@ Based on the viewCmd argument, will launch one of the following functions<br>
 showEntries : shows the todos<br>
 removeItem : removes a todo (in the DOM)<br>
 updateElementCount : updates the number of completed todos<br>
-clearCompletedButton : hides or shows the clearCompletedButton <br>
+clearCompletedButton : hides or shows the "clear completed"button <br>
 contentBlockVisibility : hides or shows the footer of the page<br>
 toggleAll : check or uncheck all the todos<br>
 setFilter : will put a button on the selected or unselected state<br>
