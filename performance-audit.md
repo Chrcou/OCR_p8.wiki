@@ -32,6 +32,8 @@ Moreover,  compared to a site in " vanilla JS ", jQuery tends to slow down pages
 
 → The competing website isn't responsive.
 
+
+Here, a comparaison of 2 website loading times : (click on the picture to see the youtube video)
 [![](http://testp8.chrcou.fr/GitHubImages/videoImg.png)](http://www.youtube.com/watch?v=w_iVh1GaxZg "Dareboost : todolistme.net vs OCR Project 8 (DA front end)")
 
  
