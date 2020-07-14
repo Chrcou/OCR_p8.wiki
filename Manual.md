@@ -1,6 +1,3 @@
-# Manual
-
-
 ## Commands
 
 Here a sumary of the app's commands.
