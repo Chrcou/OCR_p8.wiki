@@ -9,6 +9,8 @@
 <dd></dd>
 <dt><a href="#Template">Template</a></dt>
 <dd></dd>
+<dt><a href="#View">View</a></dt>
+<dd></dd>
 </dl>
 
 ## Functions
@@ -20,16 +22,6 @@
 <dt><a href="#setView">setView()</a></dt>
 <dd><p>Shortcut to controller.setView with document.location.hash as argument.
 This function will load and initialise the view</p>
-</dd>
-<dt><a href="#View">View()</a></dt>
-<dd><p>View that abstracts away the browser&#39;s DOM completely.
-It has two simple entry points:</p>
-<ul>
-<li>bind(eventName, handler)
-Takes a todo application event and registers the handler</li>
-<li>render(command, parameterObject)
-Renders the given command with the options</li>
-</ul>
 </dd>
 </dl>
 
@@ -205,7 +197,7 @@ Creates a new todo model
 ### model.read([query], [callback])
 Finds and returns a model in storage. If no query is given it'll simply
 return everything. If you pass in a string or number it'll look that up as
-the ID of the model to find. Lastly, you can pass it an object to match
+the ID of the model to find. Lastly, you can pass it an object to match
 against.
 
 **Kind**: instance method of [<code>Model</code>](#Model)  
@@ -306,8 +298,8 @@ Finds items based on a query given as a JS object
 **Example**  
 ```js
 db.find({foo: 'bar', hello: 'world'}, function (data) {
-         // data will return any items that have foo: bar and
-         // hello: world in their properties
+	 // data will return any items that have foo: bar and
+	 // hello: world in their properties
 });
 ```
 <a name="Store+findAll"></a>
@@ -405,9 +397,9 @@ or Handlebars, however, this is a vanilla JS example.
 **Example**  
 ```js
 view.show({
-        id: 1,
-        title: "Hello World",
-        completed: 0,
+	id: 1,
+	title: "Hello World",
+	completed: 0,
 });
 ```
 <a name="Template+itemCounter"></a>
@@ -434,38 +426,13 @@ Updates the text within the "Clear completed" button
 | --- | --- | --- |
 | completedTodos | <code>number</code> | The number of completed todos. |
 
-<a name="Todo"></a>
-
-## Todo(name)
-Sets up a brand new Todo list.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| name | <code>string</code> | The name of your new to do list. |
-
-<a name="setView"></a>
-
-## setView()
-Shortcut to controller.setView with document.location.hash as argument.
-This function will load and initialise the view
-
-**Kind**: global function  
 <a name="View"></a>
 
-## View()
-View that abstracts away the browser's DOM completely.
-It has two simple entry points:
+## View
+**Kind**: global class  
 
-  - bind(eventName, handler)
-    Takes a todo application event and registers the handler
-  - render(command, parameterObject)
-    Renders the given command with the options
-
-**Kind**: global function  
-
-* [View()](#View)
+* [View](#View)
+    * [new View(template)](#new_View_new)
     * [._removeItem(id)](#View+_removeItem)
     * [._clearCompletedButton(completedCount, visible)](#View+_clearCompletedButton)
     * [._setFilter(currentPage)](#View+_setFilter)
@@ -477,6 +444,22 @@ It has two simple entry points:
     * [._bindItemEditDone(handler)](#View+_bindItemEditDone)
     * [._bindItemEditCancel(handler)](#View+_bindItemEditCancel)
     * [.bind(event, handler)](#View+bind)
+
+<a name="new_View_new"></a>
+
+### new View(template)
+View that abstracts away the browser's DOM completely.
+It has two simple entry points:
+
+  - bind(eventName, handler)
+    Takes a todo application event and registers the handler
+  - render(command, parameterObject)
+    Renders the given command with the options
+
+
+| Param | Type | Description |
+| --- | --- | --- |
+| template | [<code>Template</code>](#Template) | the template of the todos list |
 
 <a name="View+_removeItem"></a>
 
@@ -504,13 +487,13 @@ This function will hide or show the button "clear completed"
 <a name="View+_setFilter"></a>
 
 ### view.\_setFilter(currentPage)
-Put the selected button on "selected" state
+Toggle a button between the "selected" and "unselected" state
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| currentPage | <code>String</code> | The name of the selected button |
+| currentPage | <code>String</code> | the target of the selected button |
 
 <a name="View+_elementComplete"></a>
 
@@ -539,7 +522,7 @@ When a todo is selected for edition, this function will put the actual value of 
 <a name="View+_editItemDone"></a>
 
 ### view.\_editItemDone(id, title)
-Once the todo is edited, restores the standard display
+Once the todo is edited, this function restores the standard display
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
@@ -551,24 +534,24 @@ Once the todo is edited, restores the standard display
 <a name="View+render"></a>
 
 ### view.render(viewCmd, parameter)
-Based on the viewCmd argument, will launch one of the following functions<br>
-showEntries : shows the todos<br>
-removeItem : removes a todo (in the DOM)<br>
-updateElementCount : updates the number of completed todos<br>
-clearCompletedButton : hides or shows the "clear completed"button <br>
-contentBlockVisibility : hides or shows the footer of the page<br>
-toggleAll : check or uncheck all the todos<br>
-setFilter : will put a button on the selected or unselected state<br>
-clearNewTodo : will clear the new todo input field<br>
-elementComplete : shows an element as completed<br>
-editItem : puts the display in editing mode<br>
-editItemDone : exits the editing mode and update the title of the todo<br>
+Based on the viewCmd argument, will launch one of the following functions <br>
+ showEntries : shows the todos <br>
+ removeItem : removes a todo (in the DOM) <br>
+ updateElementCount : updates the number of completed todos <br>
+ clearCompletedButton : hides or shows the "clear completed" button <br>
+ contentBlockVisibility : hides or shows the footer of the page <br>
+ toggleAll : toggle all the todos between uncompleted and completed state <br>
+ setFilter : Toggle a button between the "selected" and "unselected" state <br>
+ clearNewTodo : will clear the new todo input field <br>
+ elementComplete : shows an element as completed <br>
+ editItem : sets up the display in editing mode <br>
+ editItemDone : exits the editing mode and updates the title of the todo <br>
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| viewCmd | <code>String</code> | the key of the function to launch in the viewCommands object. |
+| viewCmd | <code>String</code> | the key of the function to launch in the viewCommands object. \n |
 | parameter | <code>\*</code> |  |
 
 <a name="View+_itemId"></a>
@@ -589,9 +572,9 @@ When the edition of a todo is finished, this function will handles the exiting o
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
-| Param | Type |
-| --- | --- |
-| handler | <code>\*</code> | 
+| Param | Type | Description |
+| --- | --- | --- |
+| handler | <code>\*</code> | What to do with the id and the title of a todo |
 
 <a name="View+_bindItemEditCancel"></a>
 
@@ -615,3 +598,22 @@ Add a listener to an event
 | --- | --- | --- |
 | event |  |  |
 | handler | <code>function</code> | What to do with the event |
+
+<a name="Todo"></a>
+
+## Todo(name)
+Sets up a brand new Todo list.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| name | <code>string</code> | The name of your new to do list. |
+
+<a name="setView"></a>
+
+## setView()
+Shortcut to controller.setView with document.location.hash as argument.
+This function will load and initialise the view
+
+**Kind**: global function  
