@@ -568,7 +568,7 @@ Based on a DOM element, will return a todo's id
 <a name="View+_bindItemEditDone"></a>
 
 ### view.\_bindItemEditDone(handler)
-When the edition of a todo is finished, this function will handles the exiting of edition mode
+When the edition of a todo is finished, this function will handle the exiting of edition mode
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
@@ -579,7 +579,7 @@ When the edition of a todo is finished, this function will handles the exiting o
 <a name="View+_bindItemEditCancel"></a>
 
 ### view.\_bindItemEditCancel(handler)
-When the edition of a todo is canceled, this function will handles the exiting of edition mode
+When the edition of a todo is canceled, this function will handle the exiting of edition mode
 
 **Kind**: instance method of [<code>View</code>](#View)  
 
