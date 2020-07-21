@@ -1,6 +1,6 @@
 ## Commands
 
-Here a sumary of the app's commands.
+Here a summary of the app's commands.
 
 ![Commands](http://testp8.chrcou.fr/GitHubImages/0.png)
 
@@ -10,7 +10,7 @@ Here a sumary of the app's commands.
 
 3 - A todo
 
-4 - The checkbox to declare a todo as completed (or uncompleted). This box is uncheked by default.
+4 - The checkbox to declare a todo as completed (or uncompleted). This box is unchecked by default.
 
 5 - The button to show all todos
 
@@ -24,7 +24,7 @@ To create a new todo, click on the field number 1, and write the todo. Once it's
 
 ## Edit a todo
 
-To edit a todo, double-click on a todo field (like the number 3) and write your todo. Press return to confirm or escape to cancel. The edition mode is like this capture : 
+To edit a todo, double-click on a todo field (like the number 3) and write your todo. Press return to confirm or escape to cancel. The edition mode is like this capture: 
 
 ![Edition of a todo](http://testp8.chrcou.fr/GitHubImages/1.png)
 
@@ -34,18 +34,18 @@ To change the state of a todo click on the checkbox (number 4) on the left side 
 
 ## Toggle all todos
 
-This functon will change the state of all todo : 
+This function will change the state of all todo : 
 
 - If the first todo of the list is completed, all the todos will switch to uncompleted state.
 - If the first todo is uncompleted, all the todos will switch to completed state.
 
 
 
-To use it, click on the arrow(number 2) near the creation field.
+To use it, click on the arrow (number 2) near the creation field.
 
 ## Delete a todo
 
-To delete a todo, click on the cross which appears on a the right when a todo is hovered. 
+To delete a todo, click on the cross which appears on the right when a todo is hovered. 
 
 ![The cross to detele a todo](http://testp8.chrcou.fr/GitHubImages/2.png)
 
@@ -68,5 +68,5 @@ To delete all completed todos, you must be in all todos or completed todo view. 
 All the todos are stored in the browers' local storages :
 
 - the todos are not exported to another browser,
-- if the cache of the browser is deleted, all the todos will be lost.
+- if the local storage of the browser is cleared, all the todos will be lost.
 
