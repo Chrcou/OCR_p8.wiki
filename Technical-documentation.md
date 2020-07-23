@@ -458,7 +458,7 @@ It has two simple entry points:
 
 
 | Param | Type | Description |
-| --- | --- | --- |
+| event | <code>string</code> | The name of the event |
 | template | [<code>Template</code>](#Template) | the template of the todos list |
 
 <a name="View+_removeItem"></a>
