@@ -38,7 +38,7 @@ This function will change the state of all todo :
 
 - If all the todo are completed, all the todos will switch to uncompleted state.
 - If all the todo are uncompleted, all the todos will switch to completed state.
-- If only one todo is completed, all the todos will switch to completed state.
+- If at least one todo is completed, all the todos will switch to completed state.
 
 
 To use it, click on the arrow (number 2) near the creation field.
