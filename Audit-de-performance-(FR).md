@@ -1,11 +1,12 @@
-# Performance audit
- 
+# Audit de performance 
+
+
 Cet audit va analyser les performances du site http://todolistme.net/ et les comparer aux performances de notre projet.
 
 ![img](http://testp8.chrcou.fr/GitHubImages/scoreCard.png)
 
 
-Si d’un point de vue utilisation le site concurrent ne souffre pas d’un manque de performance particulier (créer une tache prend 40ms, la terminer 21 et la supprimer 16), il est en revanche bien moins à son aise au chargement (comme le montre la capture de l’audit LightHouse ci-dessus).
+Si d’un point de vue utilisation le site concurrent ne souffre pas d’un manque de performance particulier (créer une tâche prend 40ms, la terminer 21 et la supprimer 16), il est en revanche bien moins à son aise au chargement (comme le montre la capture de l’audit LightHouse ci-dessus).
  
 
 ![img](http://testp8.chrcou.fr/GitHubImages/domload.png)
