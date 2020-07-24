@@ -34,7 +34,7 @@ Voici une comparaison des temps de chargements des 2 sites web : (Cliquez sur l'
 [![](http://testp8.chrcou.fr/GitHubImages/videoImg.png)](http://www.youtube.com/watch?v=w_iVh1GaxZg "Dareboost : todolistme.net vs OCR Project 8 (DA front end)")
 
  
-Par conséquent, les points suivants sont à surveiller en cas d’amélioration du notre site web :
+Par conséquent, les points suivants sont à surveiller en cas d’amélioration du notre site web :<br>
 → Veiller à garder le design sur une base simple HTML + CSS
 
 → Activer la mise en cache
