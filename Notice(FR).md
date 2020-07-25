@@ -67,5 +67,5 @@ Cliquer sur ce dernier supprimera toutes les tâches terminées.
 
 Toutes les tâches sont stockées dans le "local storage" du navigateur, ce qui implique :
 
-- Les tâches ne sont donc pas disponible dans un autre navigateur (installé sur une même machine)
+- Les tâches ne sont donc pas disponibles dans un autre navigateur (installé sur une même machine)
 - Si le "local storage" d'un navigateur est effacé, les tâches le sont aussi.
