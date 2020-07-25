@@ -11,7 +11,7 @@ Si d’un point de vue utilisation le site concurrent ne souffre pas d’un manq
 
 ![img](http://testp8.chrcou.fr/GitHubImages/domload.png)
 
-Sur le graphique ci-dessus, on remarque que le DOM mets 5S à se charger complètement et que l’appel window.onload est disponible après 8s. <br>
+Sur le graphique ci-dessus, on remarque que le DOM met 5s à se charger complètement et que l’appel window.onload est disponible après 8s. <br>
 Certes, le site concurrent propose plus de fonctions(planification, listes multiples, synchronisation, etc.), mais cela ne suffit pas à expliquer entièrement ce déficit de performance. Il peut en revanche s’expliquer par :
 
 → Le design du site : ce dernier repose sur un enchevêtrement d’images, sans utiliser de sprite. Ces images pourraient par ailleurs être remplacées par un ensemble HTML+CSS qui répondrait largement à l’objectif. 
@@ -42,7 +42,7 @@ Par conséquent, les points suivants sont à surveiller en cas d’amélioration
 
 → Utiliser au maximum le JS sans librairie extérieure (à part Todo MVC sur laquelle le site repose). A ce sujet, l’utilisation d’un compilateur type webpack serait un plus. En effet, ce dernier permettrait de réunir, moyennant quelques adaptations, les fichiers JS en un seul. Cela limiterait les requêtes et les temps d’attente au chargement de la page. Par ailleurs, cette réduction des « imports » peut s’accompagner d’une « minification » des fichiers Js. Enfin, en cas de nécessité d’une compatibilité plus importante (exemple : Internet Explorer 11), webpack peut permettre d’utiliser des polyfills. Un compilateur peut également apporter ces améliorations aux fichiers CSS pour gagner encore en performance.  
 
-→ Le projet étant destinée à une petite équipe, l’utilisation d’API type google analytics et les liens vers les réseaux sociaux semblent inutiles.
+→ Le projet étant destiné à une petite équipe, l’utilisation d’API type google analytics et les liens vers les réseaux sociaux semblent inutiles.
 
 → Rendre notre application responsive.
 
