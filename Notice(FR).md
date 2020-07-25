@@ -10,7 +10,7 @@ Voici un résumé des commandes de l'application.
 
 3 - Une tâche.
 
-4 - Une case à cocher correspond à une tâche. Cocher cette case déclare une tâche comme terminée. La décocher remet la tâche au statut "en cours". Cette case n'est pas cochée par défaut.
+4 - Une case à cocher liée à une tâche. Cocher cette case déclare une tâche comme terminée. La décocher remet la tâche au statut "en cours". Cette case n'est pas cochée par défaut.
 
 5 - Le bouton pour montrer toutes les tâches.
 
