@@ -33,7 +33,7 @@ This function will load and initialise the view</p>
 
 - [Controller](#Controller)
   - [new Controller(model, view)](#new_Controller_new)
-  - [.setView(&#x27;&#x27;)](#Controller+setView)
+  - [.setView(locationHash)](#Controller+setView)
   - [.showAll()](#Controller+showAll)
   - [.showActive()](#Controller+showActive)
   - [.showCompleted()](#Controller+showCompleted)
@@ -62,7 +62,7 @@ Takes a model and view and acts as the controller between them
 
 <a name="Controller+setView"></a>
 
-### controller.setView(&#x27;&#x27;)
+### controller.setView(locationHash)
 
 Loads and initialises the view
 
@@ -232,8 +232,8 @@ Simply updates the filter nav's selected states
 
 - [Model](#Model)
   - [new Model(storage)](#new_Model_new)
-  - [.create([title], [callback])](#Model+create)
-  - [.read([query], [callback])](#Model+read)
+  - [.create(title, callback)](#Model+create)
+  - [.read(query, callback)](#Model+read)
   - [.update(id, data, callback)](#Model+update)
   - [.remove(id, callback)](#Model+remove)
   - [.removeAll(callback)](#Model+removeAll)
@@ -251,7 +251,7 @@ Creates a new Model instance and hooks up the storage.
 
 <a name="Model+create"></a>
 
-### model.create([title], [callback])
+### model.create(title, callback)
 
 Creates a new todo model
 
@@ -259,12 +259,12 @@ Creates a new todo model
 
 | Param      | Type                  | Description                                     |
 | ---------- | --------------------- | ----------------------------------------------- |
-| [title]    | <code>string</code>   | The title of the task                           |
-| [callback] | <code>function</code> | The callback to fire after the model is created |
+| title   | <code>string</code>   | The title of the task                           |
+| callback | <code>function</code> | The callback to fire after the model is created |
 
 <a name="Model+read"></a>
 
-### model.read([query], [callback])
+### model.read(query, callback)
 
 Finds and returns a model in storage. If no query is given it'll simply
 return everything. If you pass in a string or number it'll look that up as
@@ -275,8 +275,8 @@ against.
 
 | Param      | Type                                                              | Description                                   |
 | ---------- | ----------------------------------------------------------------- | --------------------------------------------- |
-| [query]    | <code>string</code> \| <code>number</code> \| <code>object</code> | A query to match models against               |
-| [callback] | <code>function</code>                                             | The callback to fire after the model is found |
+| query   | <code>string</code> \| <code>number</code> \| <code>object</code> | A query to match models against               |
+| callback | <code>function</code>                                             | The callback to fire after the model is found |
 
 **Example**
 
