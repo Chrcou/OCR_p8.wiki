@@ -70,7 +70,7 @@ Loads and initialises the view
 
 | Param | Type                | Description |
 | ----- | ------------------- | ----------- |
-| locationHash    | <code>string</code> |   Can be : ' ' | 'active' | 'completed' |
+| locationHash    | <code>string</code> |   Can be : ' ' or 'active' or 'completed' |
 
 <a name="Controller+showAll"></a>
 
