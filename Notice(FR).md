@@ -37,10 +37,10 @@ Pour changer l'état d'une tâche (n°3), cliquez sur la case à cocher n°4.
 ## Changer l'état de toutes les tâches
 
 Cette fonction va changer l'état de toutes les tâches.
-
--> Si toutes les tâches sont terminées, toutes les tâches passeront à l'état "en cours"
--> Si toutes les tâches sont en cours, toutes les tâches passeront à l'état "terminée".
--> Si une seule tâche est terminée, toutes les autres passeront à l'état "terminée".
+<br>
+-> Si toutes les tâches sont terminées, toutes les tâches passeront à l'état "en cours",<br>
+-> Si toutes les tâches sont en cours, toutes les tâches passeront à l'état "terminée",<br>
+-> Si une seule tâche est terminée, toutes les autres passeront à l'état "terminée".<br>
 
 
 Pour utiliser cette fonction, cliquer sur la flèche orientée vers le bas (n°2).
