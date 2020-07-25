@@ -24,7 +24,7 @@ Certes, le site concurrent propose plus de fonctions(planification, listes multi
 
 On peut également ajouter que, de manière générale, jQuery alourdit les pages , par rapport à un site en « JS pur ».
 
-→ Certaines dépendances externes, type google apis, ou jquery bloquent la page en attendant pendant le chargement.
+→ Certaines dépendances externes, type google apis, ou jquery bloquent la page en attendant leurs chargements.
 
 → D’un point de vue structure de l’application, le nombre de requêtes est de 95(mesure par dareboost), ce qui est trop important et rejoint donc les points précédents.
 
@@ -35,10 +35,10 @@ Voici une comparaison des temps de chargements des 2 sites web : (Cliquez sur l'
 
  
 Par conséquent, les points suivants sont à surveiller en cas d’amélioration du notre site web :<br>
-→ Veiller à garder le design sur une base simple HTML + CSS
+<br>
+→ Veiller à garder le design sur une base HTML + CSS
 
 → Activer la mise en cache
-
 
 → Utiliser au maximum le JS sans librairie extérieure (à part Todo MVC sur laquelle le site repose). A ce sujet, l’utilisation d’un compilateur type webpack serait un plus. En effet, ce dernier permettrait de réunir, moyennant quelques adaptations, les fichiers JS en un seul. Cela limiterait les requêtes et les temps d’attente au chargement de la page. Par ailleurs, cette réduction des « imports » peut s’accompagner d’une « minification » des fichiers Js. Enfin, en cas de nécessité d’une compatibilité plus importante (exemple : Internet Explorer 11), webpack peut permettre d’utiliser des polyfills. Un compilateur peut également apporter ces améliorations aux fichiers CSS pour gagner encore en performance.  
 
