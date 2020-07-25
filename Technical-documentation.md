@@ -677,7 +677,7 @@ When the edition of a todo is finished, this function will handle the exiting of
 
 | Param   | Type            | Description                                    |
 | ------- | --------------- | ---------------------------------------------- |
-| handler | <code>\*</code> | What to do with the id and the title of a todo |
+| handler | <code>Function</code> | What to do with the id and the title of a todo |
 
 <a name="View+_bindItemEditCancel"></a>
 
