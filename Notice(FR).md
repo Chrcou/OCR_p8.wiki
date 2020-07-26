@@ -1,4 +1,4 @@
-## Commands
+## Commandes
 
 Voici un résumé des commandes de l'application.
 
